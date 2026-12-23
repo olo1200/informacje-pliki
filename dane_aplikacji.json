@@ -1,5 +1,5 @@
 {
-  "aktualizacja": "2026-12-22 15:17",
+  "aktualizacja": "2026-12-23 15:09",
   "rynek": {
     "inflacja": "3.1",
     "obligacje": {
@@ -10,30 +10,6 @@
   },
   "okazje": {
     "konta_oszczednosciowe": [
-      {
-        "bank": "Credit Agricole",
-        "produkt": "Rachunek Oszczędzam Plus",
-        "glowna_wartosc": "7.0%",
-        "haczyki": [
-          "Promocja: Do 1000 zł zwrotów za płatności w punktach gastronomicznych. Warunki: Oferta dla nowych klientów, którzy otwor..."
-        ],
-        "rekomendacja": "Porównaj limit kwoty i czas trwania promocji.",
-        "link": "https://www.bankier.pl/e/lead/590?source=api-oszczednosciowe",
-        "badges": [
-          "👑 HIT RYNKU",
-          "✨ DLA WSZYSTKICH ŚRODKÓW"
-        ],
-        "kalkulator_zysku": {
-          "okres_miesiecy": 3,
-          "zysk_10k_netto": 141.75,
-          "zysk_10k_tekst": "+141,75 zł",
-          "zysk_50k_netto": 708.75,
-          "zysk_50k_tekst": "+708,75 zł",
-          "zysk_100k_netto": 1417.5,
-          "zysk_100k_tekst": "+1 417,50 zł",
-          "etykieta": "Zysk: +708,75 zł w 3 mies."
-        }
-      },
       {
         "bank": "Bank Pekao",
         "produkt": "Konto oszczędnościowe",
@@ -155,7 +131,7 @@
           "Promocja: Elastyczne Konto Oszczędnościowe. Warunki:"
         ],
         "rekomendacja": "Porównaj limit kwoty i czas trwania promocji.",
-        "link": "https://prostodo.pl/c?zid=80486336595&tid=5530&ha=916075328&r=7835",
+        "link": "https://prostodo.pl/c?zid=40311329770&tid=5530&ha=2060858105&r=5730",
         "badges": [
           "✨ DLA WSZYSTKICH ŚRODKÓW"
         ],
@@ -220,7 +196,7 @@
           "Promocja: Rachunek oszczędnościowy. Warunki:"
         ],
         "rekomendacja": "Porównaj limit kwoty i czas trwania promocji.",
-        "link": "https://prostodo.pl/c?zid=52019552665&tid=3823&ha=3307738411&r=2984",
+        "link": "https://prostodo.pl/c?zid=87640439315&tid=3823&ha=2100465029&r=9333",
         "badges": [
           "✨ DLA WSZYSTKICH ŚRODKÓW"
         ],
@@ -399,12 +375,249 @@
     ],
     "konta_osobiste": [
       {
+        "bank": "Bank Pekao",
+        "produkt": "Konto Przekorzystne",
+        "glowna_wartosc": "2700 zł",
+        "podtytul_premii": "300 zł gotówka na start + do 2400 zł podróże",
+        "haczyki": [
+          "- 100 zł - za otwarcie i aktywność na koncie: otwarcie konta z kartą do tego konta, aplikacją PeoPay i Pekao24, zalogowa..."
+        ],
+        "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
+        "link": "https://www.bankier.pl/e/lead/2848?source=api-konta-osobiste",
+        "badges": [
+          "👑 HIT RYNKU",
+          "💰 REKORDOWA PREMIA",
+          "🔁 CASHBACK ZA PŁATNOŚCI"
+        ],
+        "debug_bonus": {
+          "ai_meta": {
+            "reward_amount": 2700.0,
+            "reward_currency": "PLN",
+            "reward_type": "cash",
+            "is_cash_reward": true,
+            "display_value": "2700 zł",
+            "conditions_summary": "",
+            "confidence": 0.9000000000000001,
+            "reason": "Nadpisano AI ekstrakcją deterministyczną. Najwyższy dodatnio oceniony kandydat: 2700 zł",
+            "haczyki": [],
+            "rekomendacja": "",
+            "pre_extraction": {
+              "reward_amount": 2700.0,
+              "reward_type": "cash",
+              "is_cash_reward": true,
+              "display_value": "2700 zł",
+              "conditions_summary": "",
+              "confidence": 0.9000000000000001,
+              "reason": "Najwyższy dodatnio oceniony kandydat: 2700 zł",
+              "candidates": [
+                {
+                  "value": 2400.0,
+                  "label": "2400 zł",
+                  "score": 10
+                },
+                {
+                  "value": 2700.0,
+                  "label": "2700 zł",
+                  "score": 5
+                },
+                {
+                  "value": 100.0,
+                  "label": "100 zł",
+                  "score": 5
+                },
+                {
+                  "value": 200.0,
+                  "label": "200 zł",
+                  "score": 0
+                }
+              ]
+            }
+          },
+          "pre_extraction": {
+            "reward_amount": 2700.0,
+            "reward_type": "cash",
+            "is_cash_reward": true,
+            "display_value": "2700 zł",
+            "conditions_summary": "",
+            "confidence": 0.9000000000000001,
+            "reason": "Najwyższy dodatnio oceniony kandydat: 2700 zł",
+            "candidates": [
+              {
+                "value": 2400.0,
+                "label": "2400 zł",
+                "score": 10
+              },
+              {
+                "value": 2700.0,
+                "label": "2700 zł",
+                "score": 5
+              },
+              {
+                "value": 100.0,
+                "label": "100 zł",
+                "score": 5
+              },
+              {
+                "value": 200.0,
+                "label": "200 zł",
+                "score": 0
+              }
+            ]
+          },
+          "bonus": "2700 zł",
+          "bonus_opis": "- 100 zł - za otwarcie i aktywność na koncie: otwarcie konta z kartą do tego konta, aplikacją PeoPay i Pekao24, zalogowanie się do jednego z nich, złożenie oświadczenia i zgód marketingowe oraz wykonanie min. 10 transakcji bezgotówkowych kartą do tego konta do końca miesiąca następującego po miesiącu otwarcia</br>\r\n- 200 zł za zrobienie min. 10 transakcji bezgotówkowych kartą do Konta Przekorzystnego w 2. i 3. miesiącu kalendarzowym po miesiącu otwarcia konta</br>\r\n- do 2400 zł zwrotu za przystąpienie do Promocji Podróżnej. Płać swoją złotą kartą do konta lub BLIKIEM i zyskaj nawet 2400 zł na wydatki podróżne. Szczegóły dostępne w regulaminie Promocji Podróżnej.",
+          "promo_terms": "",
+          "representative_example": ""
+        }
+      },
+      {
+        "bank": "Erste Bank Polska",
+        "produkt": "Konto Smart",
+        "glowna_wartosc": "1350 zł",
+        "podtytul_premii": "Cashback i zwroty za płatności",
+        "haczyki": [
+          "Na bonus do 1350 zł składa się: - do 700 zł (4 x 150 zł + 100 zł) – za aktywność przez 4 miesiące po otwarciu konta: wpł..."
+        ],
+        "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
+        "link": "https://www.bankier.pl/e/lead/392?source=api-konta-osobiste",
+        "badges": [
+          "👑 HIT RYNKU",
+          "💰 REKORDOWA PREMIA",
+          "🔁 DO 50 ZŁ/MIES. CASHBACK"
+        ],
+        "waznosc": {
+          "data_konca": "2027-01-31",
+          "dni_do_konca": 39,
+          "etykieta": "Ważne do: 31.01.2027"
+        },
+        "debug_bonus": {
+          "ai_meta": {
+            "reward_amount": 1350.0,
+            "reward_currency": "PLN",
+            "reward_type": "cash",
+            "is_cash_reward": true,
+            "display_value": "1350 zł",
+            "conditions_summary": "",
+            "confidence": 0.93,
+            "reason": "Nadpisano AI ekstrakcją deterministyczną. Najwyższy dodatnio oceniony kandydat: 1350 zł",
+            "haczyki": [],
+            "rekomendacja": "",
+            "pre_extraction": {
+              "reward_amount": 1350.0,
+              "reward_type": "cash",
+              "is_cash_reward": true,
+              "display_value": "1350 zł",
+              "conditions_summary": "",
+              "confidence": 0.93,
+              "reason": "Najwyższy dodatnio oceniony kandydat: 1350 zł",
+              "candidates": [
+                {
+                  "value": 1350.0,
+                  "label": "1350 zł",
+                  "score": 10
+                },
+                {
+                  "value": 700.0,
+                  "label": "700 zł",
+                  "score": 10
+                },
+                {
+                  "value": 350.0,
+                  "label": "350 zł",
+                  "score": 10
+                },
+                {
+                  "value": 300.0,
+                  "label": "300 zł",
+                  "score": 10
+                },
+                {
+                  "value": 150.0,
+                  "label": "150 zł",
+                  "score": 5
+                },
+                {
+                  "value": 100.0,
+                  "label": "100 zł",
+                  "score": 5
+                },
+                {
+                  "value": 50.0,
+                  "label": "50 zł",
+                  "score": -1
+                },
+                {
+                  "value": 25.0,
+                  "label": "25 zł",
+                  "score": -1
+                }
+              ]
+            }
+          },
+          "pre_extraction": {
+            "reward_amount": 1350.0,
+            "reward_type": "cash",
+            "is_cash_reward": true,
+            "display_value": "1350 zł",
+            "conditions_summary": "",
+            "confidence": 0.93,
+            "reason": "Najwyższy dodatnio oceniony kandydat: 1350 zł",
+            "candidates": [
+              {
+                "value": 1350.0,
+                "label": "1350 zł",
+                "score": 10
+              },
+              {
+                "value": 700.0,
+                "label": "700 zł",
+                "score": 10
+              },
+              {
+                "value": 350.0,
+                "label": "350 zł",
+                "score": 10
+              },
+              {
+                "value": 300.0,
+                "label": "300 zł",
+                "score": 10
+              },
+              {
+                "value": 150.0,
+                "label": "150 zł",
+                "score": 5
+              },
+              {
+                "value": 100.0,
+                "label": "100 zł",
+                "score": 5
+              },
+              {
+                "value": 50.0,
+                "label": "50 zł",
+                "score": -1
+              },
+              {
+                "value": 25.0,
+                "label": "25 zł",
+                "score": -1
+              }
+            ]
+          },
+          "bonus": "1350 zł",
+          "bonus_opis": "Na bonus do 1350 zł składa się:<br>\r\n- do 700 zł (4 x 150 zł + 100 zł) – za aktywność przez 4 miesiące po otwarciu konta: wpływ min. 2000 zł, płatności kartą/BLIKIEM na min. 300 zł, wpłata min. 100 zł na Moje Cele i logowanie w aplikacji (+100 zł za komplet warunków w każdym z 4 miesięcy)<br>\r\n- do 300 zł rocznie – 1% zwrotu (do 25 zł/mies.) za opłacanie faktur za media z konta i ich zgłaszanie w Erste online<br>\r\n- do 350 zł z kontem dla dziecka (7–17 lat) – 50 zł na e-karcie do Żabki oraz 20% zwrotu za płatności kartą/BLIKIEM (do 50 zł/mies. przez 6 miesięcy)<br>\r\n- promocja „do 700 zł na dobry początek” trwa do 31.01.2027 r. (limit: 40 000 kont) dla osób bez konta w PLN w Erste/dawnym Santanderze od 1.12.2024 r., a promocja dla dziecka do 28.02.2027 r. (limit: 20 000 kont)",
+          "promo_terms": "",
+          "representative_example": ""
+        }
+      },
+      {
         "bank": "mBank",
         "produkt": "eKonto do usług",
         "glowna_wartosc": "1300 zł",
         "podtytul_premii": "Gotówka na start + e-bony",
         "haczyki": [
-          "Wpływ min. 2000 zł, płatności kartą min. 350 zł, bony do Biedronki oraz premie pieniężne."
+          "- do 300 zł w bonach do Biedronki (6 bonów po 50 zł przez 6 miesięcy) – za zapis do promocji na stronie, złożenie tego s..."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
         "link": "https://www.bankier.pl/e/lead/3332?source=api-konta-osobiste",
@@ -415,7 +628,7 @@
         ],
         "waznosc": {
           "data_konca": "2027-02-04",
-          "dni_do_konca": 44,
+          "dni_do_konca": 43,
           "etykieta": "Ważne do: 04.02.2027"
         },
         "debug_bonus": {
@@ -425,7 +638,7 @@
             "reward_type": "cash",
             "is_cash_reward": true,
             "display_value": "1300 zł",
-            "conditions_summary": "Wpływ min. 2000 zł, płatności kartą min. 350 zł, bony do Biedronki oraz premie pieniężne.",
+            "conditions_summary": "",
             "confidence": 0.9000000000000001,
             "reason": "Nadpisano AI ekstrakcją deterministyczną. Najwyższy dodatnio oceniony kandydat: 1300 zł",
             "haczyki": [],
@@ -545,7 +758,7 @@
         "glowna_wartosc": "1100 zł",
         "podtytul_premii": "Czysta gotówka na start",
         "haczyki": [
-          "Wpływ min. 1500 zł, 10 transakcji kartą, logowanie przez 12 miesięcy oraz otwarcie Konta Lokacyjnego/Pełnego Marzeń z saldo min. 500 zł."
+          "Zyskaj do 900 zł: - 75 zł za każdy miesiąc, w którym zapewnisz wpływ na konto min. 1500 zł, wykonasz min. 10 transakcji..."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
         "link": "https://www.bankier.pl/e/lead/1437?source=api-konta-osobiste",
@@ -556,7 +769,7 @@
         ],
         "waznosc": {
           "data_konca": "2027-01-10",
-          "dni_do_konca": 19,
+          "dni_do_konca": 18,
           "etykieta": "Ważne do: 10.01.2027"
         },
         "debug_bonus": {
@@ -566,9 +779,9 @@
             "reward_type": "cash",
             "is_cash_reward": true,
             "display_value": "1100 zł",
-            "conditions_summary": "Wpływ min. 1500 zł, 10 transakcji kartą, logowanie przez 12 miesięcy oraz otwarcie Konta Lokacyjnego/Pełnego Marzeń z saldo min. 500 zł.",
-            "confidence": 0.95,
-            "reason": "Suma 12 miesięcy po 75 zł (900 zł) plus 200 zł za konto oszczędnościowe.",
+            "conditions_summary": "",
+            "confidence": 0.9000000000000001,
+            "reason": "Nadpisano AI ekstrakcją deterministyczną. Najwyższy dodatnio oceniony kandydat: 1100 zł",
             "haczyki": [],
             "rekomendacja": "",
             "pre_extraction": {
@@ -661,15 +874,15 @@
         }
       },
       {
-        "bank": "Nest Bank",
+        "bank": "Nest Bank S.A.",
         "produkt": "Nest Konto",
         "glowna_wartosc": "1060 zł",
         "podtytul_premii": "2% do 50 zł/mies. cashback (do 1200 zł) + 50 zł kantor",
         "haczyki": [
-          "Wpływ wynagrodzenia (do 700 zł) oraz zwrot 2% za zakupy (do 30 zł miesięcznie przez 12 miesięcy, czyli 360 zł)."
+          "Za otwarcie Nest Konta i spełnienie warunków promocji można otrzymać do 1060 zł premii pieniężnej, w tym do 700 zł za wp..."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://www.bankier.pl/e/lead/1562?source=api-konta-osobiste",
+        "link": "https://prostodo.pl/c?zid=85242962191&tid=4838&ha=4088458974&r=1574",
         "badges": [
           "👑 HIT RYNKU",
           "💰 REKORDOWA PREMIA",
@@ -682,9 +895,9 @@
             "reward_type": "cash",
             "is_cash_reward": true,
             "display_value": "1060 zł",
-            "conditions_summary": "Wpływ wynagrodzenia (do 700 zł) oraz zwrot 2% za zakupy (do 30 zł miesięcznie przez 12 miesięcy, czyli 360 zł).",
-            "confidence": 0.95,
-            "reason": "Suma premii za wynagrodzenie (700 zł) oraz rocznego moneybacku (360 zł).",
+            "conditions_summary": "",
+            "confidence": 0.93,
+            "reason": "Nadpisano AI ekstrakcją deterministyczną. Najwyższy dodatnio oceniony kandydat: 1060 zł",
             "haczyki": [],
             "rekomendacja": "",
             "pre_extraction": {
@@ -693,17 +906,27 @@
               "is_cash_reward": true,
               "display_value": "1060 zł",
               "conditions_summary": "",
-              "confidence": 0.9000000000000001,
+              "confidence": 0.93,
               "reason": "Najwyższy dodatnio oceniony kandydat: 1060 zł",
               "candidates": [
                 {
-                  "value": 180.0,
-                  "label": "180 zł",
+                  "value": 600.0,
+                  "label": "600 zł",
                   "score": 12
+                },
+                {
+                  "value": 1060.0,
+                  "label": "1060 zł",
+                  "score": 10
                 },
                 {
                   "value": 700.0,
                   "label": "700 zł",
+                  "score": 10
+                },
+                {
+                  "value": 500.0,
+                  "label": "500 zł",
                   "score": 10
                 },
                 {
@@ -712,24 +935,19 @@
                   "score": 10
                 },
                 {
-                  "value": 1060.0,
-                  "label": "1060 zł",
-                  "score": 5
-                },
-                {
                   "value": 200.0,
                   "label": "200 zł",
-                  "score": 5
+                  "score": 10
                 },
                 {
                   "value": 50.0,
                   "label": "50 zł",
-                  "score": -10
+                  "score": -6
                 },
                 {
-                  "value": 30.0,
-                  "label": "30 zł",
-                  "score": -16
+                  "value": 3000.0,
+                  "label": "3000 zł",
+                  "score": -10
                 }
               ]
             }
@@ -740,17 +958,27 @@
             "is_cash_reward": true,
             "display_value": "1060 zł",
             "conditions_summary": "",
-            "confidence": 0.9000000000000001,
+            "confidence": 0.93,
             "reason": "Najwyższy dodatnio oceniony kandydat: 1060 zł",
             "candidates": [
               {
-                "value": 180.0,
-                "label": "180 zł",
+                "value": 600.0,
+                "label": "600 zł",
                 "score": 12
+              },
+              {
+                "value": 1060.0,
+                "label": "1060 zł",
+                "score": 10
               },
               {
                 "value": 700.0,
                 "label": "700 zł",
+                "score": 10
+              },
+              {
+                "value": 500.0,
+                "label": "500 zł",
                 "score": 10
               },
               {
@@ -759,137 +987,26 @@
                 "score": 10
               },
               {
-                "value": 1060.0,
-                "label": "1060 zł",
-                "score": 5
-              },
-              {
                 "value": 200.0,
                 "label": "200 zł",
-                "score": 5
-              },
-              {
-                "value": 50.0,
-                "label": "50 zł",
-                "score": -10
-              },
-              {
-                "value": 30.0,
-                "label": "30 zł",
-                "score": -16
-              }
-            ]
-          },
-          "bonus": "1060 zł",
-          "bonus_opis": "Premia za wynagrodzenie – do 700 zł:<br>\r\n- 200 zł za pierwszy wpływ wynagrodzenia. 50 zł za każdy kolejny wpływ wynagrodzenia (maksymalnie do 10 miesięcy)<br>\r\nZwrot za zakupy (moneyback) – do 360 zł:<br>\r\n- do 360 zł - zwrot za zakupy: 2% zwrotu za płatności kartą lub BLIKIEM, jeśli w tym samym miesiącu zapewnisz wpływ wynagrodzenia. Maksymalnie 30 zł miesięcznie przez 12 miesięcy.",
-          "promo_terms": "",
-          "representative_example": ""
-        }
-      },
-      {
-        "bank": "Crédit Agricole",
-        "produkt": "Konto dla Ciebie MAX",
-        "glowna_wartosc": "1000 zł",
-        "podtytul_premii": "do 100 zł/mies. zwrotu za zakupy / gastronomię",
-        "haczyki": [
-          "Zwrot 10 zł za każde wydane 50 zł w gastronomii (max 100 zł miesięcznie przez 10 miesięcy)."
-        ],
-        "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://www.bankier.pl/e/lead/1362?source=api-konta-osobiste",
-        "badges": [
-          "👑 HIT RYNKU",
-          "💰 REKORDOWA PREMIA",
-          "🔁 DO 100 ZŁ/MIES. CASHBACK"
-        ],
-        "debug_bonus": {
-          "ai_meta": {
-            "reward_amount": 1000.0,
-            "reward_currency": "PLN",
-            "reward_type": "cash",
-            "is_cash_reward": true,
-            "display_value": "1000 zł",
-            "conditions_summary": "Zwrot 10 zł za każde wydane 50 zł w gastronomii (max 100 zł miesięcznie przez 10 miesięcy).",
-            "confidence": 0.95,
-            "reason": "Miesięczny cashback 100 zł przez 10 miesięcy daje łączną roczną kwotę 1000 zł.",
-            "haczyki": [],
-            "rekomendacja": "",
-            "pre_extraction": {
-              "reward_amount": 600.0,
-              "reward_type": "cash",
-              "is_cash_reward": true,
-              "display_value": "600 zł",
-              "conditions_summary": "",
-              "confidence": 0.93,
-              "reason": "Najwyższy dodatnio oceniony kandydat: 600 zł",
-              "candidates": [
-                {
-                  "value": 600.0,
-                  "label": "600 zł",
-                  "score": 12
-                },
-                {
-                  "value": 100.0,
-                  "label": "100 zł",
-                  "score": 10
-                },
-                {
-                  "value": 1000.0,
-                  "label": "1000 zł",
-                  "score": 0
-                },
-                {
-                  "value": 500.0,
-                  "label": "500 zł",
-                  "score": 0
-                },
-                {
-                  "value": 50.0,
-                  "label": "50 zł",
-                  "score": 0
-                }
-              ]
-            }
-          },
-          "pre_extraction": {
-            "reward_amount": 600.0,
-            "reward_type": "cash",
-            "is_cash_reward": true,
-            "display_value": "600 zł",
-            "conditions_summary": "",
-            "confidence": 0.93,
-            "reason": "Najwyższy dodatnio oceniony kandydat: 600 zł",
-            "candidates": [
-              {
-                "value": 600.0,
-                "label": "600 zł",
-                "score": 12
-              },
-              {
-                "value": 100.0,
-                "label": "100 zł",
                 "score": 10
               },
               {
-                "value": 1000.0,
-                "label": "1000 zł",
-                "score": 0
-              },
-              {
-                "value": 500.0,
-                "label": "500 zł",
-                "score": 0
-              },
-              {
                 "value": 50.0,
                 "label": "50 zł",
-                "score": 0
+                "score": -6
+              },
+              {
+                "value": 3000.0,
+                "label": "3000 zł",
+                "score": -10
               }
             ]
           },
-          "bonus": "1000 zł",
-          "bonus_opis": "- 1000 zł - za płatności w gastronomii - bank zwróci Ci 10 zł za każde wydane 50 zł kartą lub BLIKIEM w restauracjach, kawiarniach i punktach gastronomicznych. Maksymalnie możesz zyskać 100 zł miesięcznie przez 10 miesięcy. Wymagane jest utrzymanie zgód marketingowych.<br>\r\n- 500 zł - za codzienne zakupy (promocja alternatywna) - zamiast zwrotów za gastronomię możesz wybrać zwrot 3% wartości za codzienne zakupy kartą lub BLIKIEM. Zyskasz do 50 zł miesięcznie przez 10 miesięcy, pod warunkiem wykonania min. 10 transakcji w miesiącu.",
+          "bonus": "Za otwarcie Nest Konta i spełnienie warunków promocji można otrzymać do 1060 zł premii pieniężnej, w tym do 700 zł za wpływy wynagrodzenia oraz do 360 zł zwrotu za płatności kartą lub BLIKIEM. Jak zyskać 200 zł premii powitalnej za wynagrodzenie? 1. W okresie od 1.10.2026 r. do 31.03.2027 r. należy złożyć wniosek o Nest Konto i zawrzeć umowę w ciągu 14 dni od złożenia wniosku. 2. Należy wyrazić wymagane zgody marketingowe. 3. Najpóźniej do końca drugiego pełnego miesiąca kalendarzowego po miesiącu otwarcia konta należy zapewnić pierwszy wpływ wynagrodzenia: a. min. 1500 zł – dla osób poniżej 26. roku życia, b. min. 3000 zł – dla osób w wieku 26 lat lub więcej. Za spełnienie warunków można otrzymać jednorazową premię 200 zł. Jak zyskać do 500 zł za kolejne wpływy wynagrodzenia? 1. W każdym z 10 kolejnych miesięcy kalendarzowych po miesiącu, za który przysługuje premia powitalna, należy zapewnić wpływ wynagrodzenia w wysokości min. 1500 zł lub 3000 zł, zależnie od wieku. 2. Należy utrzymywać wymagane zgody marketingowe. Za spełnienie warunków można otrzymać 50 zł miesięcznie, maksymalnie 500 zł przez 10 miesięcy. Jak zyskać do 360 zł zwrotu za zakupy? 1. W danym miesiącu należy zapewnić wpływ wynagrodzenia w wysokości min. 1500 zł dla osób poniżej 26 lat lub min. 3000 zł dla osób w wieku 26 lat lub więcej. 2. W tym samym miesiącu należy wykonać co najmniej jedną transakcję bezgotówkową kartą do Nest Konta lub BLIKIEM. 3. Należy utrzymywać wymagane zgody marketingowe. 4. Wszystkie warunki należy spełnić po raz pierwszy najpóźniej do końca drugiego pełnego miesiąca kalendarzowego następującego po miesiącu otwarcia konta. Za spełnienie warunków przysługuje zwrot w wysokości 2% wartości transakcji bezgotówkowych, maksymalnie 30 zł miesięcznie przez 12 kolejnych miesięcy, czyli do 360 zł łącznie. Promocja trwa od 1.10.2026 r. do 31.03.2027 r. Jest przeznaczona dla osób, które od 1.01.2026 r. do dnia złożenia wniosku nie posiadały konta osobistego w Nest Banku, również jako współposiadacze. Aby otrzymać premie, należy utrzymywać wymagane zgody marketingowe oraz spełniać warunki wpływów wynagrodzenia i aktywności w odpowiednich miesiącach. Niespełnienie warunków w danym miesiącu oznacza brak premii za ten miesiąc, bez przedłużenia okresu promocji.",
+          "bonus_opis": "Za otwarcie Nest Konta i spełnienie warunków promocji można otrzymać do 1060 zł premii pieniężnej, w tym do 700 zł za wpływy wynagrodzenia oraz do 360 zł zwrotu za płatności kartą lub BLIKIEM. Jak zyskać 200 zł premii powitalnej za wynagrodzenie? 1. W okresie od 1.10.2026 r. do 31.03.2027 r. należy złożyć wniosek o Nest Konto i zawrzeć umowę w ciągu 14 dni od złożenia wniosku. 2. Należy wyrazić wymagane zgody marketingowe. 3. Najpóźniej do końca drugiego pełnego miesiąca kalendarzowego po miesiącu otwarcia konta należy zapewnić pierwszy wpływ wynagrodzenia: a. min. 1500 zł – dla osób poniżej 26. roku życia, b. min. 3000 zł – dla osób w wieku 26 lat lub więcej. Za spełnienie warunków można otrzymać jednorazową premię 200 zł. Jak zyskać do 500 zł za kolejne wpływy wynagrodzenia? 1. W każdym z 10 kolejnych miesięcy kalendarzowych po miesiącu, za który przysługuje premia powitalna, należy zapewnić wpływ wynagrodzenia w wysokości min. 1500 zł lub 3000 zł, zależnie od wieku. 2. Należy utrzymywać wymagane zgody marketingowe. Za spełnienie warunków można otrzymać 50 zł miesięcznie, maksymalnie 500 zł przez 10 miesięcy. Jak zyskać do 360 zł zwrotu za zakupy? 1. W danym miesiącu należy zapewnić wpływ wynagrodzenia w wysokości min. 1500 zł dla osób poniżej 26 lat lub min. 3000 zł dla osób w wieku 26 lat lub więcej. 2. W tym samym miesiącu należy wykonać co najmniej jedną transakcję bezgotówkową kartą do Nest Konta lub BLIKIEM. 3. Należy utrzymywać wymagane zgody marketingowe. 4. Wszystkie warunki należy spełnić po raz pierwszy najpóźniej do końca drugiego pełnego miesiąca kalendarzowego następującego po miesiącu otwarcia konta. Za spełnienie warunków przysługuje zwrot w wysokości 2% wartości transakcji bezgotówkowych, maksymalnie 30 zł miesięcznie przez 12 kolejnych miesięcy, czyli do 360 zł łącznie. Promocja trwa od 1.10.2026 r. do 31.03.2027 r. Jest przeznaczona dla osób, które od 1.01.2026 r. do dnia złożenia wniosku nie posiadały konta osobistego w Nest Banku, również jako współposiadacze. Aby otrzymać premie, należy utrzymywać wymagane zgody marketingowe oraz spełniać warunki wpływów wynagrodzenia i aktywności w odpowiednich miesiącach. Niespełnienie warunków w danym miesiącu oznacza brak premii za ten miesiąc, bez przedłużenia okresu promocji.",
           "promo_terms": "",
-          "representative_example": ""
+          "representative_example": "Za otwarcie Nest Konta i spełnienie warunków promocji można otrzymać do 1060 zł premii pieniężnej, w tym do 700 zł za wpływy wynagrodzenia oraz do 360 zł zwrotu za płatności kartą lub BLIKIEM. Jak zyskać 200 zł premii powitalnej za wynagrodzenie? 1. W okresie od 1.10.2026 r. do 31.03.2027 r. należy złożyć wniosek o Nest Konto i zawrzeć umowę w ciągu 14 dni od złożenia wniosku. 2. Należy wyrazić wy"
         }
       },
       {
@@ -898,10 +1015,10 @@
         "glowna_wartosc": "1000 zł",
         "podtytul_premii": "Gotówka na start (do 1000 zł w etapach)",
         "haczyki": [
-          "Otwarcie konta z kartą, zgody, wpływy, płatności portfelem mobilnym i rejestracja BLIK."
+          "Za otwarcie konta Klient może zyskać do 1000 zł w promocjach z kontem Millennium 360° i Kontem 360° Junior, w tym do 800..."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://prostodo.pl/c?zid=63973631355&tid=6048&ha=2572485487&r=4116",
+        "link": "https://prostodo.pl/c?zid=93271816357&tid=6048&ha=3928371198&r=3845",
         "badges": [
           "👑 HIT RYNKU",
           "💰 REKORDOWA PREMIA",
@@ -909,7 +1026,7 @@
         ],
         "waznosc": {
           "data_konca": "2027-01-31",
-          "dni_do_konca": 40,
+          "dni_do_konca": 39,
           "etykieta": "Ważne do: 31.01.2027"
         },
         "debug_bonus": {
@@ -919,7 +1036,7 @@
             "reward_type": "cash",
             "is_cash_reward": true,
             "display_value": "1000 zł",
-            "conditions_summary": "Otwarcie konta z kartą, zgody, wpływy, płatności portfelem mobilnym i rejestracja BLIK.",
+            "conditions_summary": "",
             "confidence": 0.93,
             "reason": "Nadpisano AI ekstrakcją deterministyczną. Najwyższy dodatnio oceniony kandydat: 1000 zł",
             "haczyki": [],
@@ -1019,7 +1136,7 @@
         "glowna_wartosc": "900 zł",
         "podtytul_premii": "Premia gotówkowa + kody korzyści",
         "haczyki": [
-          "Otwarcie PKO Konta za Zero z kartą Visa, kod PROSTO (do 600 zł) oraz PKO Konta Dziecka/Młodych (do 300 zł)."
+          "- do 600 zł – otwórz online PKO Konto za Zero z kartą Visa, wpisz kod PROSTO i spełnij pozostałe warunki promocji „Prost..."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
         "link": "https://www.bankier.pl/e/lead/2361?source=api-konta-osobiste",
@@ -1035,9 +1152,9 @@
             "reward_type": "cash",
             "is_cash_reward": true,
             "display_value": "900 zł",
-            "conditions_summary": "Otwarcie PKO Konta za Zero z kartą Visa, kod PROSTO (do 600 zł) oraz PKO Konta Dziecka/Młodych (do 300 zł).",
-            "confidence": 0.95,
-            "reason": "Suma nagród do 600 zł + do 300 zł.",
+            "conditions_summary": "",
+            "confidence": 0.9000000000000001,
+            "reason": "Nadpisano AI ekstrakcją deterministyczną. Najwyższy dodatnio oceniony kandydat: 900 zł",
             "haczyki": [],
             "rekomendacja": "",
             "pre_extraction": {
@@ -1105,7 +1222,7 @@
         "glowna_wartosc": "800 zł",
         "podtytul_premii": "Czysta gotówka na start",
         "haczyki": [
-          "Kod START800, otwarcie w aplikacji, transakcje mobilne, wpływ min. 3000 zł (lub 1500 zł < 24 lat) i 10 transakcji przez 6 miesięcy."
+          "Aby otrzymać 800 zł premii w promocji Alior Banku, należy wpisać kod START800 podczas wypełniania wniosku i spełnić waru..."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
         "link": "https://www.bankier.pl/e/lead/1720?source=api-konta-osobiste",
@@ -1121,9 +1238,9 @@
             "reward_type": "cash",
             "is_cash_reward": true,
             "display_value": "800 zł",
-            "conditions_summary": "Kod START800, otwarcie w aplikacji, transakcje mobilne, wpływ min. 3000 zł (lub 1500 zł < 24 lat) i 10 transakcji przez 6 miesięcy.",
-            "confidence": 0.95,
-            "reason": "Suma premii na start i kolejnych nagród miesięcznych wynosi do 800 zł.",
+            "conditions_summary": "",
+            "confidence": 0.93,
+            "reason": "Nadpisano AI ekstrakcją deterministyczną. Najwyższy dodatnio oceniony kandydat: 800 zł",
             "haczyki": [],
             "rekomendacja": "",
             "pre_extraction": {
@@ -1196,111 +1313,15 @@
         }
       },
       {
-        "bank": "Erste Bank Polska",
-        "produkt": "Konto Smart",
-        "glowna_wartosc": "700 zł",
-        "podtytul_premii": "Czysta gotówka na start",
-        "haczyki": [
-          "Wpływ min. 1000 zł, 7 płatności kartą lub BLIKiem, cel oszczędnościowy i logowanie do aplikacji przez 3 miesiące."
-        ],
-        "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://www.bankier.pl/e/lead/392?source=api-konta-osobiste",
-        "badges": [
-          "👑 HIT RYNKU",
-          "💰 REKORDOWA PREMIA",
-          "💵 CZYSTA GOTÓWKA"
-        ],
-        "debug_bonus": {
-          "ai_meta": {
-            "reward_amount": 700.0,
-            "reward_currency": "PLN",
-            "reward_type": "cash",
-            "is_cash_reward": true,
-            "display_value": "700 zł",
-            "conditions_summary": "Wpływ min. 1000 zł, 7 płatności kartą lub BLIKiem, cel oszczędnościowy i logowanie do aplikacji przez 3 miesiące.",
-            "confidence": 0.95,
-            "reason": "Oferta zawiera 3x200 zł za aktywność oraz 100 zł dodatkowo za spełnienie warunków.",
-            "haczyki": [],
-            "rekomendacja": "",
-            "pre_extraction": {
-              "reward_amount": 100.0,
-              "reward_type": "cash",
-              "is_cash_reward": true,
-              "display_value": "100 zł",
-              "conditions_summary": "",
-              "confidence": 0.9000000000000001,
-              "reason": "Najwyższy dodatnio oceniony kandydat: 100 zł",
-              "candidates": [
-                {
-                  "value": 100.0,
-                  "label": "100 zł",
-                  "score": 5
-                },
-                {
-                  "value": 200.0,
-                  "label": "200 zł",
-                  "score": 0
-                },
-                {
-                  "value": 700.0,
-                  "label": "700 zł",
-                  "score": -1
-                },
-                {
-                  "value": 1000.0,
-                  "label": "1000 zł",
-                  "score": -10
-                }
-              ]
-            }
-          },
-          "pre_extraction": {
-            "reward_amount": 100.0,
-            "reward_type": "cash",
-            "is_cash_reward": true,
-            "display_value": "100 zł",
-            "conditions_summary": "",
-            "confidence": 0.9000000000000001,
-            "reason": "Najwyższy dodatnio oceniony kandydat: 100 zł",
-            "candidates": [
-              {
-                "value": 100.0,
-                "label": "100 zł",
-                "score": 5
-              },
-              {
-                "value": 200.0,
-                "label": "200 zł",
-                "score": 0
-              },
-              {
-                "value": 700.0,
-                "label": "700 zł",
-                "score": -1
-              },
-              {
-                "value": 1000.0,
-                "label": "1000 zł",
-                "score": -10
-              }
-            ]
-          },
-          "bonus": "700 zł",
-          "bonus_opis": "Do 30 listopada 2026 r. złóż wniosek i zawrzyj umowę o konto z kartą debetową oraz usługami Erste online i podczas składania wniosku wyraź zgodę na przystąpienie do promocji, zaakceptuj regulamin oraz pozostałe wymagane zgody. <br><br>\r\n3 x 200 zł premii za aktywność<br>\r\nW promocji możesz otrzymać trzy nagrody po 200 zł za każdy miesiąc, jeśli w pierwszym i dwóch kolejnych miesiącach kalendarzowych następujących po miesiącu złożenia wniosku o konto, spełnisz łącznie poniższe warunki: <br>\r\n- zapewnisz min. 1000 zł wpływu na konto otwarte w promocji;<br>\r\n- zapłacisz min. 7 razy kartą debetową lub BLIKIEM;<br>\r\n- dodasz min. jeden cel oszczędnościowy w ramach usługi Moje Cele;<br>\r\n- zalogujesz się min. raz do aplikacji mobilnej.<br><br>\r\nDodatkowo otrzymasz 100 zł, jeśli spełnisz wszystkie warunki w każdym z trzech miesięcy kalendarzowych, następujących po miesiącu złożenia wniosku.\r\n",
-          "promo_terms": "",
-          "representative_example": ""
-        }
-      },
-      {
         "bank": "Citi Bank Handlowy",
         "produkt": "CitiKonto (promocja „Zyskaj do 700 PLN w ofercie CitiKonta”)",
         "glowna_wartosc": "700 zł",
         "podtytul_premii": "Cashback i zwroty za płatności",
         "haczyki": [
-          "Otwarcie CitiKonta, transakcje kartą (min. 300 zł miesięcznie), wpływy min. 2000 zł i wynagrodzenie przez 3 miesiące."
+          "Za otwarcie konta, Klient może otrzymać: - 4 % na lokacie do 20 000 zł, - Konto SuperOszczędnościowe 3,25% do 20 000 zł,..."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://prostodo.pl/c?zid=25481731835&tid=5951&ha=90864697&r=1919",
+        "link": "https://prostodo.pl/c?zid=83130132426&tid=5951&ha=2151195142&r=4675",
         "badges": [
           "👑 HIT RYNKU",
           "💰 REKORDOWA PREMIA",
@@ -1313,9 +1334,9 @@
             "reward_type": "cash",
             "is_cash_reward": true,
             "display_value": "700 zł",
-            "conditions_summary": "Otwarcie CitiKonta, transakcje kartą (min. 300 zł miesięcznie), wpływy min. 2000 zł i wynagrodzenie przez 3 miesiące.",
-            "confidence": 0.95,
-            "reason": "Nawet do 700 zł cashbacku/premii za spełnienie warunków.",
+            "conditions_summary": "",
+            "confidence": 0.93,
+            "reason": "Nadpisano AI ekstrakcją deterministyczną. Najwyższy dodatnio oceniony kandydat: 700 zł",
             "haczyki": [],
             "rekomendacja": "",
             "pre_extraction": {
@@ -1418,44 +1439,50 @@
         }
       },
       {
-        "bank": "VeloBank",
+        "bank": "VeloBank S.A.",
         "produkt": "VeloKonto",
-        "glowna_wartosc": "600 zł",
-        "podtytul_premii": "do 50 zł/mies. cashback (rachunki, bilety, winiety)",
+        "glowna_wartosc": "700 zł",
+        "podtytul_premii": "do 50 zł/mies. cashback (rachunki, bilety) + 100 zł polecenie",
         "haczyki": [
-          "Cashback do 50 zł miesięcznie przez 12 miesięcy w ramach programu VeloKorzyści."
+          "Z VeloKontem Klient może zyskać: - 100 zł za polecenie VeloKonta swoim znajomym, - do 50 zł miesięcznego cashbacku w ram..."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://www.bankier.pl/e/lead/830?source=api-konta-osobiste",
+        "link": "https://prostodo.pl/c?zid=19756268853&tid=5545&ha=1672337546&r=1845",
         "badges": [
           "👑 HIT RYNKU",
+          "💰 REKORDOWA PREMIA",
           "🔁 DO 50 ZŁ/MIES. CASHBACK"
         ],
         "debug_bonus": {
           "ai_meta": {
-            "reward_amount": 600.0,
+            "reward_amount": 700.0,
             "reward_currency": "PLN",
             "reward_type": "cash",
             "is_cash_reward": true,
-            "display_value": "600 zł",
-            "conditions_summary": "Cashback do 50 zł miesięcznie przez 12 miesięcy w ramach programu VeloKorzyści.",
-            "confidence": 0.95,
-            "reason": "Miesięczny cashback do 50 zł przez 12 miesięcy daje 600 zł rocznie.",
+            "display_value": "700 zł",
+            "conditions_summary": "",
+            "confidence": 0.93,
+            "reason": "Nadpisano AI ekstrakcją deterministyczną. Najwyższy dodatnio oceniony kandydat: 700 zł",
             "haczyki": [],
             "rekomendacja": "",
             "pre_extraction": {
-              "reward_amount": 600.0,
+              "reward_amount": 700.0,
               "reward_type": "cash",
               "is_cash_reward": true,
-              "display_value": "600 zł",
+              "display_value": "700 zł",
               "conditions_summary": "",
               "confidence": 0.93,
-              "reason": "Najwyższy dodatnio oceniony kandydat: 600 zł",
+              "reason": "Najwyższy dodatnio oceniony kandydat: 700 zł",
               "candidates": [
                 {
-                  "value": 600.0,
-                  "label": "600 zł",
-                  "score": 10
+                  "value": 700.0,
+                  "label": "700 zł",
+                  "score": 12
+                },
+                {
+                  "value": 100.0,
+                  "label": "100 zł",
+                  "score": 5
                 },
                 {
                   "value": 50.0,
@@ -1466,18 +1493,23 @@
             }
           },
           "pre_extraction": {
-            "reward_amount": 600.0,
+            "reward_amount": 700.0,
             "reward_type": "cash",
             "is_cash_reward": true,
-            "display_value": "600 zł",
+            "display_value": "700 zł",
             "conditions_summary": "",
             "confidence": 0.93,
-            "reason": "Najwyższy dodatnio oceniony kandydat: 600 zł",
+            "reason": "Najwyższy dodatnio oceniony kandydat: 700 zł",
             "candidates": [
               {
-                "value": 600.0,
-                "label": "600 zł",
-                "score": 10
+                "value": 700.0,
+                "label": "700 zł",
+                "score": 12
+              },
+              {
+                "value": 100.0,
+                "label": "100 zł",
+                "score": 5
               },
               {
                 "value": 50.0,
@@ -1486,94 +1518,10 @@
               }
             ]
           },
-          "bonus": "600 zł",
-          "bonus_opis": "- Do 600 zł za aktywność, przez 12 miesięcy (maksymalnie 50 zł w każdym miesiącu).<br>\r\n- Cashback naliczany jest od drugiego poziomu programu za aktywne korzystanie z Moich rachunków oraz za zakup biletów, parkingów, E-Winiet i autostrad. Możesz go wypłacić na swoje konto osobiste lub oszczędnościowe w VeloBanku. Kwoty niewykorzystanego cashbacku wygasają po upływie 12 miesięcy od zakończenia miesiąca, w którym dokonano jego naliczenia.\r\n",
+          "bonus": "Z VeloKontem Klient może zyskać: - 100 zł za polecenie VeloKonta swoim znajomym, - do 50 zł miesięcznego cashbacku w ramach programu VeloKorzyści (Max VeloKorzyści na Start).",
+          "bonus_opis": "Z VeloKontem Klient może zyskać: - 100 zł za polecenie VeloKonta swoim znajomym, - do 50 zł miesięcznego cashbacku w ramach programu VeloKorzyści (Max VeloKorzyści na Start).",
           "promo_terms": "",
-          "representative_example": ""
-        }
-      },
-      {
-        "bank": "Bank Pekao",
-        "produkt": "Konto Przekorzystne (do 26 lat)",
-        "glowna_wartosc": "300 zł",
-        "podtytul_premii": "Czysta gotówka na start",
-        "haczyki": [
-          "Otwarcie online, zgody, min. 10 transakcji bezgotówkowych w pierwszym miesiącu oraz w 2. i 3. miesiącu."
-        ],
-        "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://www.bankier.pl/e/lead/1857?source=api-konta-osobiste",
-        "badges": [
-          "💵 CZYSTA GOTÓWKA"
-        ],
-        "debug_bonus": {
-          "ai_meta": {
-            "reward_amount": 300.0,
-            "reward_currency": "PLN",
-            "reward_type": "cash",
-            "is_cash_reward": true,
-            "display_value": "300 zł",
-            "conditions_summary": "Otwarcie online, zgody, min. 10 transakcji bezgotówkowych w pierwszym miesiącu oraz w 2. i 3. miesiącu.",
-            "confidence": 0.95,
-            "reason": "Suma nagrody 100 zł za start i aktywność oraz 200 zł za kolejne miesiące.",
-            "haczyki": [],
-            "rekomendacja": "",
-            "pre_extraction": {
-              "reward_amount": 300.0,
-              "reward_type": "cash",
-              "is_cash_reward": true,
-              "display_value": "300 zł",
-              "conditions_summary": "",
-              "confidence": 0.9000000000000001,
-              "reason": "Najwyższy dodatnio oceniony kandydat: 300 zł",
-              "candidates": [
-                {
-                  "value": 300.0,
-                  "label": "300 zł",
-                  "score": 5
-                },
-                {
-                  "value": 100.0,
-                  "label": "100 zł",
-                  "score": 5
-                },
-                {
-                  "value": 200.0,
-                  "label": "200 zł",
-                  "score": 0
-                }
-              ]
-            }
-          },
-          "pre_extraction": {
-            "reward_amount": 300.0,
-            "reward_type": "cash",
-            "is_cash_reward": true,
-            "display_value": "300 zł",
-            "conditions_summary": "",
-            "confidence": 0.9000000000000001,
-            "reason": "Najwyższy dodatnio oceniony kandydat: 300 zł",
-            "candidates": [
-              {
-                "value": 300.0,
-                "label": "300 zł",
-                "score": 5
-              },
-              {
-                "value": 100.0,
-                "label": "100 zł",
-                "score": 5
-              },
-              {
-                "value": 200.0,
-                "label": "200 zł",
-                "score": 0
-              }
-            ]
-          },
-          "bonus": "300 zł",
-          "bonus_opis": "- 100 zł - za otwarcie konta i aktywność. Otwórz online konto z kartą do tego konta, aplikacją PeoPay i Pekao24, zaloguj się do jednego z nich, złóż oświadczenia i zgody marketingowe oraz wykonaj min. 10 transakcji bezgotówkowych kartą do tego konta do końca miesiąca następującego po miesiącu otwarcia.</br>\r\n- 200 zł za spełnienie warunków aktywności. Zrób min. 10 transakcji bezgotówkowych kartą do Konta Przekorzystnego w 2. i 3. miesiącu kalendarzowym po miesiącu otwarcia konta.</br>\r\n",
-          "promo_terms": "",
-          "representative_example": ""
+          "representative_example": "Z VeloKontem Klient może zyskać: - 100 zł za polecenie VeloKonta swoim znajomym, - do 50 zł miesięcznego cashbacku w ramach programu VeloKorzyści (Max VeloKorzyści na Start). | VeloKonto 0 zł za prowadzenie VeloKonta, bez warunków do 50 zł miesięcznie cashbacku VeloKorzyści – indywidualny Pakiet Medyczny za 36 zł dla Ciebie lub 138 zł miesięcznie dla całej rodziny"
         }
       }
     ],
@@ -1670,7 +1618,7 @@
           "RRSO: 9.26%. Prowizja: 0%. Info: Kredyt gotówkowy w kwocie od 1 000 do 50 000 zł zł (RRSO 9,26%) od 6 do 120 miesięcy dl..."
         ],
         "rekomendacja": "Porównaj całkowity koszt i prowizję przed decyzją.",
-        "link": "https://leadstar.pl/c?pid=112247&tid=3503&ha=1443560797&r=4853",
+        "link": "https://leadstar.pl/c?pid=112247&tid=3503&ha=1443560797&r=4467",
         "badges": [
           "📉 NISKIE RRSO",
           "🎁 PROWIZJA 0%"
@@ -1684,7 +1632,7 @@
           "RRSO: 9.94%. Prowizja: 0%. Info: Pożyczka Gotówkowa 0% prowizji oprocentowanie stałe 9,50% od 15 000 zł do 50 000 zł w r..."
         ],
         "rekomendacja": "Porównaj całkowity koszt i prowizję przed decyzją.",
-        "link": "https://leadstar.pl/c?pid=112247&tid=4263&ha=1328622039&r=691",
+        "link": "https://leadstar.pl/c?pid=112247&tid=4263&ha=1328622039&r=9752",
         "badges": [
           "🎁 PROWIZJA 0%"
         ]
@@ -1755,7 +1703,7 @@
           "RRSO: 12.14%. Prowizja: 0%. Info: Pożyczka konsolidacyjna do 30% wartości przenoszonych kredytów na okres od 2 do 120 mi..."
         ],
         "rekomendacja": "Porównaj całkowity koszt i prowizję przed decyzją.",
-        "link": "https://leadstar.pl/c?pid=112247&tid=3437&ha=2204705415&r=6564",
+        "link": "https://leadstar.pl/c?pid=112247&tid=3437&ha=2204705415&r=784",
         "badges": [
           "🎁 PROWIZJA 0%"
         ]
@@ -1768,10 +1716,10 @@
         "glowna_wartosc": "6000 zł",
         "podtytul_premii": "Gotówka na start (do 1000 zł w etapach)",
         "haczyki": [
-          "Do 2400 zł zwrotu za płatności kartą/telefonem (10% wartości, max 400 zł/mc przez 6 miesięcy przy spełnieniu warunku przelewu do ZUS, logowa..."
+          "Do 2400 zł zwrotu za płatności kartą/portfelem i przelewy ZUS (10% max 400 zł/mc przez 6 miesięcy) oraz do 1800 zł za terminal POS i inne wa..."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://leadstar.pl/c?pid=112247&tid=6203&ha=3679309239&r=6321",
+        "link": "https://leadstar.pl/c?pid=112247&tid=6203&ha=3679309239&r=6200",
         "badges": [
           "👑 HIT RYNKU",
           "💰 REKORDOWA PREMIA",
@@ -1779,7 +1727,7 @@
         ],
         "waznosc": {
           "data_konca": "2027-02-28",
-          "dni_do_konca": 68,
+          "dni_do_konca": 67,
           "etykieta": "Ważne do: 28.02.2027"
         },
         "debug_bonus": {
@@ -1789,7 +1737,7 @@
             "reward_type": "cash",
             "is_cash_reward": true,
             "display_value": "6000 zł",
-            "conditions_summary": "Do 2400 zł zwrotu za płatności kartą/telefonem (10% wartości, max 400 zł/mc przez 6 miesięcy przy spełnieniu warunku przelewu do ZUS, logowa...",
+            "conditions_summary": "Do 2400 zł zwrotu za płatności kartą/portfelem i przelewy ZUS (10% max 400 zł/mc przez 6 miesięcy) oraz do 1800 zł za terminal POS i inne wa...",
             "confidence": 0.95,
             "reason": "Nadpisano AI ekstrakcją deterministyczną. Najwyższy dodatnio oceniony kandydat: 6000 zł",
             "haczyki": [],
@@ -1889,10 +1837,10 @@
         "glowna_wartosc": "5000 zł",
         "podtytul_premii": "300 zł gotówka na start + do 2400 zł podróże",
         "haczyki": [
-          "Do 200 zł za przelewy ZUS (2x 100 zł) oraz do 2400 zł zwrotu za płatności kartą (4% transakcji, max 240 zł/mc przez 10 miesięcy) i pozostałe..."
+          "Do 200 zł za przelewy do ZUS przez 2 miesiące, do 2400 zł zwrotu za transakcje bezgotówkowe kartą (4% max 240 zł/mc przez 10 miesięcy) oraz..."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://leadstar.pl/c?pid=112247&tid=3270&ha=3372779963&r=7325",
+        "link": "https://leadstar.pl/c?pid=112247&tid=3270&ha=3372779963&r=5053",
         "badges": [
           "👑 HIT RYNKU",
           "💰 REKORDOWA PREMIA",
@@ -1905,9 +1853,9 @@
             "reward_type": "cash",
             "is_cash_reward": true,
             "display_value": "5000 zł",
-            "conditions_summary": "Do 200 zł za przelewy ZUS (2x 100 zł) oraz do 2400 zł zwrotu za płatności kartą (4% transakcji, max 240 zł/mc przez 10 miesięcy) i pozostałe...",
+            "conditions_summary": "Do 200 zł za przelewy do ZUS przez 2 miesiące, do 2400 zł zwrotu za transakcje bezgotówkowe kartą (4% max 240 zł/mc przez 10 miesięcy) oraz...",
             "confidence": 0.95,
-            "reason": "Maksymalna kwota premii w promocji wynosi 5000 zł.",
+            "reason": "Maksymalna łączna pula premii w promocji wynosi do 5000 zł.",
             "haczyki": [],
             "rekomendacja": "",
             "pre_extraction": {
@@ -2025,10 +1973,10 @@
         "glowna_wartosc": "3500 zł",
         "podtytul_premii": "800 zł premia na start + korzyści",
         "haczyki": [
-          "1000 zł za otwarcie konta, wpływ min. 2000 zł, przelew do ZUS i zgody marketingowe + do 2500 zł w zwrotach (10% za płatności kartą/BLIK oraz..."
+          "1000 zł na start za wpływy min. 2000 zł, przelew do ZUS i zgody marketingowe + do 2500 zł w moneybacku i za przelewy ZUS przez 5 miesięcy."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://leadstar.pl/c?pid=112247&tid=5009&ha=2297283548&r=4317",
+        "link": "https://leadstar.pl/c?pid=112247&tid=5009&ha=2297283548&r=9886",
         "badges": [
           "👑 HIT RYNKU",
           "💰 REKORDOWA PREMIA",
@@ -2036,7 +1984,7 @@
         ],
         "waznosc": {
           "data_konca": "2027-01-31",
-          "dni_do_konca": 40,
+          "dni_do_konca": 39,
           "etykieta": "Ważne do: 31.01.2027"
         },
         "debug_bonus": {
@@ -2046,9 +1994,9 @@
             "reward_type": "cash",
             "is_cash_reward": true,
             "display_value": "3500 zł",
-            "conditions_summary": "1000 zł za otwarcie konta, wpływ min. 2000 zł, przelew do ZUS i zgody marketingowe + do 2500 zł w zwrotach (10% za płatności kartą/BLIK oraz...",
+            "conditions_summary": "1000 zł na start za wpływy min. 2000 zł, przelew do ZUS i zgody marketingowe + do 2500 zł w moneybacku i za przelewy ZUS przez 5 miesięcy.",
             "confidence": 0.95,
-            "reason": "Łączna premia gotówkowa wynosi do 3500 zł (1000 zł na start + 2500 zł w cashbacku i przelewach).",
+            "reason": "Suma premii na start (1000 zł) oraz 5-miesięcznego moneybacku/premi za ZUS (do 2500 zł).",
             "haczyki": [],
             "rekomendacja": "",
             "pre_extraction": {
@@ -2146,10 +2094,10 @@
         "glowna_wartosc": "1000 zł",
         "podtytul_premii": "Gotówka na start + e-bony",
         "haczyki": [
-          "Złożenie wniosku o rejestrację JDG oraz otwarcia konta mBiznes z kartą Mastercard, brak wcześniej prowadzonej działalności i podpisanie umow..."
+          "Złożenie wniosku o rejestrację działalności gospodarczej i otwarcie mBiznes Konta Standard z kartą oraz podpisanie umowy w ciągu 30 dni."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://leadstar.pl/c?pid=112247&tid=6093&ha=1809681750&r=4934",
+        "link": "https://leadstar.pl/c?pid=112247&tid=6093&ha=1809681750&r=7987",
         "badges": [
           "👑 HIT RYNKU",
           "💰 REKORDOWA PREMIA",
@@ -2162,9 +2110,9 @@
             "reward_type": "cash",
             "is_cash_reward": true,
             "display_value": "1000 zł",
-            "conditions_summary": "Złożenie wniosku o rejestrację JDG oraz otwarcia konta mBiznes z kartą Mastercard, brak wcześniej prowadzonej działalności i podpisanie umow...",
+            "conditions_summary": "Złożenie wniosku o rejestrację działalności gospodarczej i otwarcie mBiznes Konta Standard z kartą oraz podpisanie umowy w ciągu 30 dni.",
             "confidence": 0.95,
-            "reason": "Jednorazowa premia pieniężna w wysokości 1000 zł za założenie firmy i konta.",
+            "reason": "Jednorazowa premia pieniężna 1000 zł za założenie firmy i konta.",
             "haczyki": [],
             "rekomendacja": "",
             "pre_extraction": {
@@ -2214,10 +2162,10 @@
         "glowna_wartosc": "500 zł",
         "podtytul_premii": "Czysta gotówka na start",
         "haczyki": [
-          "W promocji „Obrączka w nagrodę – edycja II” z Kartą Kredytową z Żubrem Klient może otrzymać voucher o wartości ok. 500 z..."
+          "Brak karty Pekao od 01.01.2025 do 30.09.2026, zawarcie umowy od 01.10.2026 do 20.01.2027 z kodem OBRĄCZKA oraz wyrażenie zgód marketingowych..."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://leadstar.pl/c?pid=112247&tid=4977&ha=1944717384&r=5256",
+        "link": "https://leadstar.pl/c?pid=112247&tid=4977&ha=1944717384&r=260",
         "badges": [],
         "debug_bonus": {
           "ai_meta": {
@@ -2226,8 +2174,8 @@
             "reward_type": "cash",
             "is_cash_reward": true,
             "display_value": "500 zł",
-            "conditions_summary": "",
-            "confidence": 0.9000000000000001,
+            "conditions_summary": "Brak karty Pekao od 01.01.2025 do 30.09.2026, zawarcie umowy od 01.10.2026 do 20.01.2027 z kodem OBRĄCZKA oraz wyrażenie zgód marketingowych...",
+            "confidence": 0.95,
             "reason": "Nadpisano AI ekstrakcją deterministyczną. Najwyższy dodatnio oceniony kandydat: 500 zł",
             "haczyki": [],
             "rekomendacja": "",
@@ -2286,10 +2234,10 @@
         "glowna_wartosc": "Cashback / Punkty",
         "podtytul_premii": "",
         "haczyki": [
-          "Sprawdź warunki premii na stronie."
+          "Brak opisu promocji."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://leadstar.pl/c?pid=112247&tid=3310&ha=3106300178&r=3164",
+        "link": "https://leadstar.pl/c?pid=112247&tid=3310&ha=3106300178&r=5071",
         "badges": [],
         "debug_bonus": {
           "ai_meta": {
@@ -2298,9 +2246,9 @@
             "reward_type": "unknown",
             "is_cash_reward": false,
             "display_value": "Karta AXI Card SMART",
-            "conditions_summary": "",
+            "conditions_summary": "Brak opisu promocji.",
             "confidence": 0.0,
-            "reason": "",
+            "reason": "Brak informacji o premii w opisie oferty.",
             "haczyki": [],
             "rekomendacja": "",
             "pre_extraction": {
@@ -2336,10 +2284,10 @@
         "glowna_wartosc": "Cashback / Punkty",
         "podtytul_premii": "do 100 zł/mies. zwrotu za zakupy / gastronomię",
         "haczyki": [
-          "Sprawdź warunki premii na stronie."
+          "Brak opisu promocji."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://leadstar.pl/c?pid=112247&tid=5014&ha=3139556552&r=9834",
+        "link": "https://leadstar.pl/c?pid=112247&tid=5014&ha=3139556552&r=5212",
         "badges": [],
         "debug_bonus": {
           "ai_meta": {
@@ -2348,9 +2296,9 @@
             "reward_type": "unknown",
             "is_cash_reward": false,
             "display_value": "Karta Kredytowa",
-            "conditions_summary": "",
+            "conditions_summary": "Brak opisu promocji.",
             "confidence": 0.0,
-            "reason": "",
+            "reason": "Brak informacji o premii w opisie oferty.",
             "haczyki": [],
             "rekomendacja": "",
             "pre_extraction": {
@@ -2386,10 +2334,10 @@
         "glowna_wartosc": "Cashback / Punkty",
         "podtytul_premii": "",
         "haczyki": [
-          "Sprawdź warunki premii na stronie."
+          "Brak opisu promocji."
         ],
         "rekomendacja": "Warto sprawdzić warunki uzyskania nagrody.",
-        "link": "https://leadstar.pl/c?pid=112247&tid=6070&ha=376936182&r=9831",
+        "link": "https://leadstar.pl/c?pid=112247&tid=6070&ha=376936182&r=2214",
         "badges": [],
         "debug_bonus": {
           "ai_meta": {
@@ -2398,9 +2346,9 @@
             "reward_type": "unknown",
             "is_cash_reward": false,
             "display_value": "Karta Kredytowa Provi Sm@rt",
-            "conditions_summary": "",
+            "conditions_summary": "Brak opisu promocji.",
             "confidence": 0.0,
-            "reason": "",
+            "reason": "Brak informacji o premii w opisie oferty.",
             "haczyki": [],
             "rekomendacja": "",
             "pre_extraction": {
@@ -2542,16 +2490,6 @@
       "kod": "",
       "link": "https://clk.tradedoubler.com/click?a(3480929)p(288386)ttid(13)url(https://allegro.pl/marka/aniakruk)",
       "wazny_do": "1798757999000"
-    },
-    {
-      "id": "td_13577527",
-      "kategoria": "Sklepy",
-      "marka": "Allegro.pl (PL)",
-      "logo": "https://hst.tradedoubler.com/file/288386/loga/allegro_logo_zmienione.jpg",
-      "opis": "Telefony z gwarancją najniższej - Telefony z gwarancją najniższej ceny",
-      "kod": "",
-      "link": "https://clk.tradedoubler.com/click?a(3480929)p(288386)ttid(13)url(https://allegro.pl/kategoria/smartfony-i-telefony-komorkowe-165?black-weeks=1&stan=nowe&BEST_PRICE_GUARANTEE=1)",
-      "wazny_do": "1797980399000"
     },
     {
       "id": "td_13476057",
@@ -3190,7 +3128,7 @@
       "logo": "//img.leadmax.pl/logo/51e588faa7e0a968336c62afe2e548f9.png",
       "opis": "Rabat w wysokości 42 zł na produkty z nowej kolekcji, z wyjątkiem produktów z serii „Collaborations” przy minimalnej wartości zamówienia 495 zł.",
       "kod": "DESIGUAL-PL",
-      "link": "https://leadstar.pl/c?pid=112247&tid=3047&ha=1780692524&r=5169",
+      "link": "https://leadstar.pl/c?pid=112247&tid=3047&ha=1780692524&r=6353",
       "wazny_do": "2027-03-31 23:59:59"
     },
     {
@@ -3370,7 +3308,7 @@
       "logo": "//img.leadmax.pl/logo/ebe14cab3b0079e9233ccba10a546510.png",
       "opis": "Rabat w wysokości 50 zł przy zamówieniu za min. 500 zł.",
       "kod": "EDAXO50",
-      "link": "https://leadstar.pl/c?pid=112247&tid=3201&ha=3916271795&r=3586",
+      "link": "https://leadstar.pl/c?pid=112247&tid=3201&ha=3916271795&r=6860",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -3474,6 +3412,26 @@
       "wazny_do": ""
     },
     {
+      "id": "td_13580134",
+      "kategoria": "Sklepy",
+      "marka": "Eobuwie (PL)",
+      "logo": "http://hst.tradedoubler.com/file/274960/logo/eobuwie-100x35.jpg",
+      "opis": "Więcej wyboru. Więcej korzyści. - Więcej wyboru. Więcej korzyści. Więcej okazji. DO -45%",
+      "kod": "SNOW",
+      "link": "https://clk.tradedoubler.com/click?a(3480929)p(274960)ttid(13)url(https://eobuwie.com.pl/c/eobuwie/akcja:winterpromo_lp)",
+      "wazny_do": "1799276399000"
+    },
+    {
+      "id": "td_13580132",
+      "kategoria": "Sklepy",
+      "marka": "Eobuwie (PL)",
+      "logo": "http://hst.tradedoubler.com/file/274960/logo/eobuwie-100x35.jpg",
+      "opis": "DO -45% - TYSIĄCE OKAZJI W JEDNYM MIEJSCU DO -45% na wybrane produkty w obniżonych cenach i produkty z kodem rabatowym do środy 06.01 RÓWNIEŻ NA WYPRZEDAŻ",
+      "kod": "MORE",
+      "link": "https://clk.tradedoubler.com/click?a(3480929)p(274960)ttid(13)url(https://modivo.pl/c/modivo/akcja:winterpromo)",
+      "wazny_do": "1799276399000"
+    },
+    {
       "id": "td_13476059",
       "kategoria": "Sklepy",
       "marka": "Eobuwie (PL)",
@@ -3482,6 +3440,16 @@
       "kod": "",
       "link": "https://clk.tradedoubler.com/click?a(3480929)p(274960)ttid(13)url(https://eobuwie.com.pl/c/eobuwie/omnibus_discount:~r-5-99)",
       "wazny_do": "1799794799000"
+    },
+    {
+      "id": "5657",
+      "kategoria": "obuwie",
+      "marka": "eobuwie.pl",
+      "logo": "//img.leadmax.pl/logo/76c999f4bc26ef56ccc33804c925ed3e.png",
+      "opis": "Rabat w wysokości do 45% na wybrane produkty. Oferta obejmuje modele w obniżonych cenach przy zakupie 1 sztuki i promocje z kodem przy zakupie min. 2 sztuk. Koszyk mogą budować dowolne produkty.",
+      "kod": "SNOW",
+      "link": "https://leadstar.pl/c?pid=112247&tid=3241&ha=1929171621&r=4588",
+      "wazny_do": "2027-01-06 23:59:59"
     },
     {
       "id": "prog_ls_2719",
@@ -3870,18 +3838,8 @@
       "logo": "//img.leadmax.pl/logo/dc0441c81e4197ac779192917de442c1.png",
       "opis": "Rabat w wysokości 25% na nieprzecenione produkty przy zakupach za min. 199,99 zł.",
       "kod": "GIFT",
-      "link": "https://leadstar.pl/c?pid=112247&tid=3963&ha=1207137332&r=8890",
+      "link": "https://leadstar.pl/c?pid=112247&tid=3963&ha=1207137332&r=8996",
       "wazny_do": "2026-12-27 23:59:59"
-    },
-    {
-      "id": "td_13579811",
-      "kategoria": "Sklepy",
-      "marka": "Grupa Modne Zakupy",
-      "logo": "http://hst.tradedoubler.com/file/327345/logo/800x280intymna.jpg",
-      "opis": "do - 80% prezenty last minute - do - 80% prezenty last minute",
-      "kod": "",
-      "link": "https://clk.tradedoubler.com/click?a(3480929)p(327345)ttid(13)url(https://www.intymna.pl/c2795,18415,0,0,opt-dostepne24,prezenty)",
-      "wazny_do": "1797980399000"
     },
     {
       "id": "td_13577421",
@@ -3990,7 +3948,7 @@
       "logo": "//img.leadmax.pl/logo/14725645f7aedf68362d62ecb995808d.png",
       "opis": "Dodatkowy rabat w wysokości 15% na wybrane kosmetyki przy zakupie min. 2 szt. Nie łączy się z innymi kodami rabatowymi.",
       "kod": "MAGIA15",
-      "link": "https://leadstar.pl/c?pid=112247&tid=6172&ha=3401633314&r=1023",
+      "link": "https://leadstar.pl/c?pid=112247&tid=6172&ha=3401633314&r=7558",
       "wazny_do": "2027-01-03 23:59:59"
     },
     {
@@ -4760,7 +4718,7 @@
       "logo": "//img.leadmax.pl/logo/532e5342e18e5f8e5b1952aec5381c98.png",
       "opis": "Rabat w wysokości 20% od najlepszej dostępnej ceny w Leonardo Hotel Lago di Garda – Wellness and Spa",
       "kod": "LEOGARDA20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=5561&ha=1023165607&r=3180",
+      "link": "https://leadstar.pl/c?pid=112247&tid=5561&ha=1023165607&r=512",
       "wazny_do": "2027-01-31 23:59:59"
     },
     {
@@ -4770,7 +4728,7 @@
       "logo": "//img.leadmax.pl/logo/532e5342e18e5f8e5b1952aec5381c98.png",
       "opis": "Rabat w wysokości 20% w Hotel Évian-les-Bains by Leonardo Hotels i butelka wina w prezencie, w zależności od dostępności. Dotyczy pobytów do 4 stycznia 2027 r.",
       "kod": "EVIAN2026",
-      "link": "https://leadstar.pl/c?pid=112247&tid=5561&ha=1023165607&r=7489",
+      "link": "https://leadstar.pl/c?pid=112247&tid=5561&ha=1023165607&r=1581",
       "wazny_do": "2027-01-04 23:59:59"
     },
     {
@@ -5030,7 +4988,7 @@
       "logo": "//img.leadmax.pl/logo/f7f1d4418af8e788b62c4e192c4d077d.png",
       "opis": "Rabat w wysokości 30 zł na zakupy przy płatności PayPo.",
       "kod": "MATRAS30",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4876&ha=3908905548&r=6839",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4876&ha=3908905548&r=6904",
       "wazny_do": "2026-12-31 23:59:59"
     },
     {
@@ -5170,7 +5128,7 @@
       "logo": "//img.leadmax.pl/logo/9cc23c0c5151f9f88ec83ac39c5544e6.png",
       "opis": "Rabat w wysokości 30% na wybrane modele w pełnej cenie.",
       "kod": "WIN30",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4728&ha=4048057719&r=3361",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4728&ha=4048057719&r=4073",
       "wazny_do": "2026-12-31 23:59:59"
     },
     {
@@ -5204,14 +5162,24 @@
       "wazny_do": ""
     },
     {
-      "id": "prog_ls_3416",
-      "kategoria": "Sklepy",
+      "id": "5615",
+      "kategoria": "moda",
       "marka": "Modivo",
-      "logo": "https://img.leadmax.pl/logo/1344feb24a2380b348c9bfdac415a1b2.png",
-      "opis": "Sklep internetowy • ponad 300 tys. produktów od ponad 1700 marek • darmowa dostawa • bezpieczeństwo zakupów gwarantowane",
-      "kod": "SPRAWDŹ",
-      "link": "https://leadstar.pl/c?pid=112247&tid=3416&ha=4089555516&r=5191",
-      "wazny_do": ""
+      "logo": "//img.leadmax.pl/logo/1344feb24a2380b348c9bfdac415a1b2.png",
+      "opis": "Rabat w wysokości do 45% na wybrane produkty. Oferta obejmuje modele w obniżonych cenach przy zakupie 1 sztuki i promocje z kodem przy zakupie min. 2 sztuk. Koszyk mogą budować dowolne produkty.",
+      "kod": "MORE",
+      "link": "https://leadstar.pl/c?pid=112247&tid=3416&ha=4089555516&r=1565",
+      "wazny_do": "2027-01-06 23:59:59"
+    },
+    {
+      "id": "td_13580133",
+      "kategoria": "Sklepy",
+      "marka": "Modivo.pl",
+      "logo": "https://hst.tradedoubler.com/file/300315/100x75.png",
+      "opis": "DO -45% - TYSIĄCE OKAZJI W JEDNYM MIEJSCU DO -45% na wybrane produkty w obniżonych cenach i produkty z kodem rabatowym do środy 06.01 RÓWNIEŻ NA WYPRZEDAŻ",
+      "kod": "MORE",
+      "link": "https://clk.tradedoubler.com/click?a(3480929)p(300315)ttid(13)url(https://modivo.pl/c/modivo/akcja:winterpromo)",
+      "wazny_do": "1799276399000"
     },
     {
       "id": "prog_ls_3978",
@@ -5270,7 +5238,7 @@
       "logo": "//img.leadmax.pl/logo/59f049cea878f66f138f7e8e685d0ebf.png",
       "opis": "Rabat w wysokości 20% na lampy z serii Bosso (Artera). Działa dla zarejestrowanych klientów.",
       "kod": "BOSSO20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=6128&ha=3502065456&r=4764",
+      "link": "https://leadstar.pl/c?pid=112247&tid=6128&ha=3502065456&r=1877",
       "wazny_do": "2027-01-11 23:59:59"
     },
     {
@@ -5424,14 +5392,14 @@
       "wazny_do": ""
     },
     {
-      "id": "prog_ls_2771",
-      "kategoria": "Sklepy",
+      "id": "5660",
+      "kategoria": "sport i zdrowie",
       "marka": "New Balance",
-      "logo": "https://img.leadmax.pl/logo/be236e35906b8d8ea132b1d471601f4c.png",
-      "opis": "Sklep internetowy z obuwiem • obuwie klasyczne, biegowe, na siłownię, do piłki nożnej oraz tenisa • najnowsze kolekcje odzieży • darmowa dostawa przy zamówieniu za min. 150 zł",
-      "kod": "SPRAWDŹ",
-      "link": "https://leadstar.pl/c?pid=112247&tid=2771&ha=1794805554&r=9536",
-      "wazny_do": ""
+      "logo": "//img.leadmax.pl/logo/be236e35906b8d8ea132b1d471601f4c.png",
+      "opis": "Dodatkowy rabat w wysokości 11% od cen outletowych.",
+      "kod": "NBSALE11",
+      "link": "https://leadstar.pl/c?pid=112247&tid=2771&ha=1794805554&r=1485",
+      "wazny_do": "2027-02-07 23:59:59"
     },
     {
       "id": "td_prog_242338",
@@ -5470,7 +5438,7 @@
       "logo": "//img.leadmax.pl/logo/9a75b83cd45943e8f09164b9dae2e68d.png",
       "opis": "Rabat w wysokości 35% na pierwszy miesiąc wszystkich subskrypcji.",
       "kod": "WINTER35",
-      "link": "https://leadstar.pl/c?pid=112247&tid=2867&ha=3635337694&r=1884",
+      "link": "https://leadstar.pl/c?pid=112247&tid=2867&ha=3635337694&r=9734",
       "wazny_do": "2027-02-28 23:59:59"
     },
     {
@@ -5520,7 +5488,7 @@
       "logo": "//img.leadmax.pl/logo/67af74ef133dcd2038bab1c81aa95fb8.png",
       "opis": "Rabat w wysokości 200 zł na pierścionek zaręczynowy.",
       "kod": "WYBIERZ200",
-      "link": "https://leadstar.pl/c?pid=112247&tid=6184&ha=3033958743&r=5027",
+      "link": "https://leadstar.pl/c?pid=112247&tid=6184&ha=3033958743&r=5810",
       "wazny_do": "2026-12-31 23:59:59"
     },
     {
@@ -5710,7 +5678,7 @@
       "logo": "//img.leadmax.pl/logo/78ed29ac35ad40c6a3dc94352d3c3a2d.png",
       "opis": "Rabat w wysokości 35%. Rabat łączy się z produktami w promocji i programem lojalnościowym.",
       "kod": "HELLO35",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4224&ha=1719711697&r=1236",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4224&ha=1719711697&r=6761",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -5944,14 +5912,14 @@
       "wazny_do": ""
     },
     {
-      "id": "5623",
-      "kategoria": "moda",
+      "id": "prog_ls_5383",
+      "kategoria": "Sklepy",
       "marka": "PROSTO",
-      "logo": "//img.leadmax.pl/logo/5bdc902f95c0a71be2a00582f8631d51.png",
-      "opis": "Rabat w wysokości 40% na dział SALE.",
-      "kod": "HOHO40",
-      "link": "https://leadstar.pl/c?pid=112247&tid=5383&ha=535184269&r=9123",
-      "wazny_do": "2026-12-22 23:59:59"
+      "logo": "https://img.leadmax.pl/logo/5bdc902f95c0a71be2a00582f8631d51.png",
+      "opis": "🎁 BONUS: Po zapisaniu do newslettera 10% zniżki na pierwsze zakupy.",
+      "kod": "SPRAWDŹ",
+      "link": "https://leadstar.pl/c?pid=112247&tid=5383&ha=535184269&r=7781",
+      "wazny_do": ""
     },
     {
       "id": "td_13577438",
@@ -6000,7 +5968,7 @@
       "logo": "//img.leadmax.pl/logo/19653e82a9cf6d40e47a063ff5e0185a.png",
       "opis": "Rabat w wysokości 25 zł dla nowych użytkowników, uwzględnia on zniżkę na dwa pierwsze zamówienia.",
       "kod": "2psiakarma25",
-      "link": "https://leadstar.pl/c?pid=112247&tid=5302&ha=3470125136&r=2093",
+      "link": "https://leadstar.pl/c?pid=112247&tid=5302&ha=3470125136&r=1151",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6020,28 +5988,8 @@
       "logo": "//img.leadmax.pl/logo/e031f52cfd14dfeb6a6ea19718f35b12.png",
       "opis": "Dodatkowy rabat w wysokości 25% na wybrane produkty Outlet.",
       "kod": "OUTLET25",
-      "link": "https://leadstar.pl/c?pid=112247&tid=3092&ha=509454978&r=5196",
+      "link": "https://leadstar.pl/c?pid=112247&tid=3092&ha=509454978&r=4563",
       "wazny_do": "0000-00-00 00:00:00"
-    },
-    {
-      "id": "5604",
-      "kategoria": "moda",
-      "marka": "Puccini",
-      "logo": "//img.leadmax.pl/logo/e031f52cfd14dfeb6a6ea19718f35b12.png",
-      "opis": "Rabat w wysokości 20% na wybrane walizki, torby i plecaki przy zakupach za min. 199 zł.",
-      "kod": "XMAS20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=3092&ha=509454978&r=6454",
-      "wazny_do": "2026-12-22 23:59:59"
-    },
-    {
-      "id": "5605",
-      "kategoria": "moda",
-      "marka": "Puccini",
-      "logo": "//img.leadmax.pl/logo/e031f52cfd14dfeb6a6ea19718f35b12.png",
-      "opis": "Rabat w wysokości 25% na wybrane produkty Puccini.",
-      "kod": "XMAS25",
-      "link": "https://leadstar.pl/c?pid=112247&tid=3092&ha=509454978&r=5820",
-      "wazny_do": "2026-12-22 23:59:59"
     },
     {
       "id": "prog_ls_5738",
@@ -6260,7 +6208,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 20% na całą ofertę sklepu.",
       "kod": "SEKRECIK-20-LEAD",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=4282",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=1042",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6270,7 +6218,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 20% na masażery do ciała i twarzy.",
       "kod": "MASAŻERY-20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=4514",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=8199",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6280,7 +6228,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 20% na Body Painting.",
       "kod": "BodyPainting-20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=9187",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=9480",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6290,7 +6238,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 20% na cellulit tj.: suplementy, kosmetyki, rajstopy i pończochy.",
       "kod": "CELLULIT-20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=6328",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=3895",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6300,7 +6248,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 20% na szlafroczki i koszulki nocne.",
       "kod": "SZLAFROCZKI-20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=1980",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=8701",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6310,7 +6258,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 20% na rajstopy, pończochy, leginsy, podkolanówki, paski do pończoch, rajstopy.",
       "kod": "PIEKNENOGI-20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=451",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=4932",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6320,7 +6268,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 20% na komplety bielizny.",
       "kod": "KOMPLETY-20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=8497",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=3446",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6330,7 +6278,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 25% na gry dla dorosłych.",
       "kod": "GRY-25",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=1862",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=8420",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6340,7 +6288,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 30% na peruki.",
       "kod": "PERUKI-30",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=1347",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=6688",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6350,7 +6298,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 30% na buty na platformie.",
       "kod": "BUTYPLATFORMA-30",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=2141",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=9955",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6360,7 +6308,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 20% na piżamy damskie.",
       "kod": "PIZAMYDAMSKIE-20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=1025",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=7830",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6370,7 +6318,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 20% na piżamy męskie.",
       "kod": "PIZAMYMESKIE-20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=7983",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=2761",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6380,7 +6328,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 20% na szlafroki męskie.",
       "kod": "SZLAFROKI-20M",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=7853",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=8086",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6390,7 +6338,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 20% na szlafroki damskie.",
       "kod": "SZLAFROKI-20D",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=373",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=6754",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6400,7 +6348,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 30% na świece do masażu.",
       "kod": "MASAZESWIECA-30",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=9231",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=2088",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6410,7 +6358,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 30% na śmieszne gadżety.",
       "kod": "SMIESZNE-30",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=8193",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=5507",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6420,7 +6368,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 30% na śmieszne kubki, kubki imprezowe, kubki na prezenty .",
       "kod": "KUBKI-30",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=9648",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=5022",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6430,7 +6378,7 @@
       "logo": "//img.leadmax.pl/logo/4eb7a15d7757f793f778d1e268ba7564.png",
       "opis": "Rabat w wysokości 20% na majteczki dla kobiet tj. stringi, figi, szorty.",
       "kod": "MAJTECZKI-20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=1299",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4710&ha=1202474008&r=301",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6880,7 +6828,7 @@
       "logo": "//img.leadmax.pl/logo/42616220c3701d0827e4b2b1a7c6a9c8.png",
       "opis": "Rabat w wysokości 10% na wszystko.",
       "kod": "ls10",
-      "link": "https://leadstar.pl/c?pid=112247&tid=6115&ha=2931421487&r=1821",
+      "link": "https://leadstar.pl/c?pid=112247&tid=6115&ha=2931421487&r=1749",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -6900,7 +6848,7 @@
       "logo": "//img.leadmax.pl/logo/7842a1d7c296ca69923752d1f1e0183e.png",
       "opis": "Rabat w wysokości 10%.",
       "kod": "SOTHO2026",
-      "link": "https://leadstar.pl/c?pid=112247&tid=5806&ha=961682026&r=8035",
+      "link": "https://leadstar.pl/c?pid=112247&tid=5806&ha=961682026&r=6071",
       "wazny_do": "2026-12-31 23:59:59"
     },
     {
@@ -6910,7 +6858,7 @@
       "logo": "//img.leadmax.pl/logo/dd41cfb1de23d07783e8062b2c03053b.png",
       "opis": "Rabat w wysokości 5%, łączy się z trwającymi promocjami, bez minimalnej kwoty zamówienia.",
       "kod": "WSALES26PL",
-      "link": "https://leadstar.pl/c?pid=112247&tid=2876&ha=781329355&r=8024",
+      "link": "https://leadstar.pl/c?pid=112247&tid=2876&ha=781329355&r=1356",
       "wazny_do": "2027-02-02 23:59:59"
     },
     {
@@ -7040,8 +6988,18 @@
       "logo": "//img.leadmax.pl/logo/a86df409508476d28e906d4837f03dd3.png",
       "opis": "Rabat w wysokości 30 zł na pierwsze zakupy z PayPo.",
       "kod": "TANIA30",
-      "link": "https://leadstar.pl/c?pid=112247&tid=1744&ha=2852222223&r=9674",
+      "link": "https://leadstar.pl/c?pid=112247&tid=1744&ha=2852222223&r=3473",
       "wazny_do": "2027-01-20 23:59:59"
+    },
+    {
+      "id": "5640",
+      "kategoria": "hobby",
+      "marka": "Tania książka",
+      "logo": "//img.leadmax.pl/logo/a86df409508476d28e906d4837f03dd3.png",
+      "opis": "Rabat w wysokości 10% na wybrany asortyment przy zakupach za min 99 zł – produkty spoza akcji nie wliczają się do tej kwoty. *Rabat liczony jest od aktualnej ceny produktów objętych akcją. *Rabat nie obejmuje kosztów dostawy ani produktów spoza akcji. *Kod nie łączy się z innymi promocjami, rabatami ani kodami rabatowymi. Lista produktów objętych akcją może się zmieniać w zależności od dostępności.",
+      "kod": "NOWYROK10",
+      "link": "https://leadstar.pl/c?pid=112247&tid=1744&ha=2852222223&r=8157",
+      "wazny_do": "2027-01-04 23:59:59"
     },
     {
       "id": "prog_ls_5699",
@@ -7110,7 +7068,7 @@
       "logo": "//img.leadmax.pl/logo/38ed4135e3f9c336a9eb9f6fd8adb3d4.png",
       "opis": "Rabat w wysokości 25% na nieprzecenione produkty przy zakupach za min. 149,99 zł.",
       "kod": "SANTA",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4506&ha=2486139700&r=3416",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4506&ha=2486139700&r=5389",
       "wazny_do": "2026-12-27 23:59:59"
     },
     {
@@ -7120,7 +7078,7 @@
       "logo": "//img.leadmax.pl/logo/4bc61e5cd76120211a4964fcc781871e.png",
       "opis": "Prezent szampon do włosów hair routine za 1 zł przy zakupach za min. 130 zł.",
       "kod": "HAIR",
-      "link": "https://leadstar.pl/c?pid=112247&tid=3261&ha=1060402094&r=6682",
+      "link": "https://leadstar.pl/c?pid=112247&tid=3261&ha=1060402094&r=663",
       "wazny_do": "2026-12-27 23:59:59"
     },
     {
@@ -7200,7 +7158,7 @@
       "logo": "//img.leadmax.pl/logo/6c5f8dbfe78dd72e5c1de3d72f66e413.png",
       "opis": "Rabat w wysokości 10% na pierwsze zamówieniu przy zakupach za min. 199 zł. Nie dotyczy towarów przecenionych.",
       "kod": "PLUS10",
-      "link": "https://leadstar.pl/c?pid=112247&tid=5467&ha=365673139&r=9758",
+      "link": "https://leadstar.pl/c?pid=112247&tid=5467&ha=365673139&r=935",
       "wazny_do": "0000-00-00 00:00:00"
     },
     {
@@ -7344,24 +7302,24 @@
       "wazny_do": ""
     },
     {
-      "id": "td_13579663",
+      "id": "td_prog_274831",
       "kategoria": "Sklepy",
       "marka": "VOBIS (PL)",
       "logo": "http://hst.tradedoubler.com/file/274831/vobis_800x280.jpg",
-      "opis": "Świateczny finał wyprzedaży - Świateczny finał wyprzedaży",
-      "kod": "",
-      "link": "https://link.vobis.pl/click?a(3480929)p(274831)ttid(13)url(https://vobis.pl/prezentyswiateczne-promocje?)",
-      "wazny_do": "1797980399000"
+      "opis": "Sprawdź najnowsze okazje i promocje w sklepie VOBIS (PL)!",
+      "kod": "SPRAWDŹ",
+      "link": "https://vobis.pl",
+      "wazny_do": ""
     },
     {
-      "id": "5618",
-      "kategoria": "moda",
+      "id": "prog_ls_6224",
+      "kategoria": "Sklepy",
       "marka": "Volcano",
-      "logo": "//img.leadmax.pl/logo/0b7d7e2f077920a2a744cc3e1bb5918c.png",
-      "opis": "Rabat w wysokości 30%. Dotyczy wybranych produktów z kategorii Outlet przy wartości koszyka 299 zł.",
-      "kod": "OUTLET30",
-      "link": "https://leadstar.pl/c?pid=112247&tid=6224&ha=614838444&r=478",
-      "wazny_do": "2026-12-22 23:59:59"
+      "logo": "https://img.leadmax.pl/logo/0b7d7e2f077920a2a744cc3e1bb5918c.png",
+      "opis": "🎁 BONUS: Rabat w wysokości 50 zł na pierwsze zakupy powyżej 250 zł po zapisie do newslettera.",
+      "kod": "SPRAWDŹ",
+      "link": "https://leadstar.pl/c?pid=112247&tid=6224&ha=614838444&r=2362",
+      "wazny_do": ""
     },
     {
       "id": "prog_ls_5473",
@@ -7450,7 +7408,7 @@
       "logo": "//img.leadmax.pl/logo/139a349ca1947429cb9846cc83ed6803.png",
       "opis": "Rabat w wysokości 5% na cały koszyk przy zakupach za min. 249,90 zł.",
       "kod": "LEAWITTCHEN5_26",
-      "link": "https://leadstar.pl/c?pid=112247&tid=2368&ha=1492720373&r=2561",
+      "link": "https://leadstar.pl/c?pid=112247&tid=2368&ha=1492720373&r=4510",
       "wazny_do": "2026-12-31 23:59:59"
     },
     {
@@ -7530,7 +7488,7 @@
       "logo": "//img.leadmax.pl/logo/6d0ec4fd81ddf742f0b157e969cd0a41.png",
       "opis": "Rabat w wysokości 10% na wszystko.",
       "kod": "ALERABAT10",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4064&ha=1787749614&r=1554",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4064&ha=1787749614&r=7762",
       "wazny_do": "2026-12-31 23:59:59"
     },
     {
@@ -7540,7 +7498,7 @@
       "logo": "//img.leadmax.pl/logo/6d0ec4fd81ddf742f0b157e969cd0a41.png",
       "opis": "Rabat w wysokości 5% na wszystko.",
       "kod": "RABAT5",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4064&ha=1787749614&r=8468",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4064&ha=1787749614&r=9154",
       "wazny_do": "2026-12-31 23:59:59"
     },
     {
@@ -7600,7 +7558,7 @@
       "logo": "//img.leadmax.pl/logo/03aeaa66ef5020f661220622e8fc63aa.png",
       "opis": "Rabat w wysokości 20% na wszystkie nieprzecenione produkty.",
       "kod": "XMAS20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=6127&ha=1391317217&r=323",
+      "link": "https://leadstar.pl/c?pid=112247&tid=6127&ha=1391317217&r=911",
       "wazny_do": "2026-12-31 23:59:59"
     },
     {
@@ -7960,7 +7918,7 @@
       "logo": "//img.leadmax.pl/logo/05e8d08b31e656e8704efc3485cf199d.png",
       "opis": "Rabat w wysokości 30 zł na zakupy przy płatności PayPo.",
       "kod": "ZNAK30",
-      "link": "https://leadstar.pl/c?pid=112247&tid=2685&ha=3361443987&r=372",
+      "link": "https://leadstar.pl/c?pid=112247&tid=2685&ha=3361443987&r=9454",
       "wazny_do": "2026-12-31 23:59:59"
     },
     {
@@ -7980,7 +7938,7 @@
       "logo": "//img.leadmax.pl/logo/f29bd67c361436e33090782d5a2be59d.png",
       "opis": "Rabat w wysokości 25% na produkty PurinaOne dla nowych klientów.",
       "kod": "PURINAONE25",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4610&ha=3789244332&r=79",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4610&ha=3789244332&r=3250",
       "wazny_do": "2026-12-31 23:59:59"
     },
     {
@@ -7990,7 +7948,7 @@
       "logo": "//img.leadmax.pl/logo/f29bd67c361436e33090782d5a2be59d.png",
       "opis": "Rabat w wysokości 25% na produkty Gourmet dla nowych klientów.",
       "kod": "25GOURMET",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4610&ha=3789244332&r=4329",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4610&ha=3789244332&r=9213",
       "wazny_do": "2026-12-31 23:59:59"
     },
     {
@@ -8000,7 +7958,7 @@
       "logo": "//img.leadmax.pl/logo/f29bd67c361436e33090782d5a2be59d.png",
       "opis": "Rabat w wysokości 20% na produkty Pedigree.",
       "kod": "PEDIGREE20",
-      "link": "https://leadstar.pl/c?pid=112247&tid=4610&ha=3789244332&r=417",
+      "link": "https://leadstar.pl/c?pid=112247&tid=4610&ha=3789244332&r=174",
       "wazny_do": "2026-12-31 23:59:59"
     },
     {
